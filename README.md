@@ -40,32 +40,51 @@ Full-stack, mobile, and applied-ML engineer experienced in shipping production s
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/-Express.js-000000?logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
-
-REST APIs · Webhooks · tRPC · Event-Driven Architecture · Authentication (BetterAuth, Firebase Auth)
+![tRPC](https://img.shields.io/badge/-tRPC-2596BE?logo=trpc&logoColor=white)
+![JSON Web Tokens](https://img.shields.io/badge/-JWT-000000?logo=jsonwebtokens&logoColor=white)
+![Firebase Auth](https://img.shields.io/badge/-Firebase_Auth-FFCA28?logo=firebase&logoColor=black)
+![BetterAuth](https://img.shields.io/badge/-BetterAuth-09090B?logoColor=white)
+![REST APIs](https://img.shields.io/badge/-REST_APIs-005571?logoColor=white)
+![Webhooks](https://img.shields.io/badge/-Webhooks-1A1A1A?logoColor=white)
+![Event-Driven Architecture](https://img.shields.io/badge/-Event--Driven_Architecture-FF9900?logo=apachekafka&logoColor=black)
 
 **AI / ML**
 
-OpenAI API · Prompt Engineering · Machine Learning · Natural Language Processing · Model Training & Evaluation · OCR & Computer-Vision Integration
+![OpenAI](https://img.shields.io/badge/-OpenAI-412991?logo=openai&logoColor=white)
+![Google AI Studio](https://img.shields.io/badge/-Google_AI_Studio-4285F4?logo=google&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/-pandas-150458?logo=pandas&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/-Machine_Learning-FF6F00?logoColor=white)
+![Natural Language Processing](https://img.shields.io/badge/-Natural_Language_Processing-412991?logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/-Prompt_Engineering-F7DF1E?logoColor=black)
+![Model Training & Evaluation](https://img.shields.io/badge/-Model_Training_&_Evaluation-013243?logoColor=white)
+![OCR & Computer Vision](https://img.shields.io/badge/-OCR_&_Computer_Vision-8A2BE2?logo=opencv&logoColor=white)
 
-**Databases**
+**Databases & ORMs**
 
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/-Neon-00E599?logo=neon&logoColor=black)
+![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?logo=supabase&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?logo=supabase&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/-Drizzle_ORM-C5F74F?logo=drizzle&logoColor=black)
 
-**Tools & DevOps**
+**Tools, Cloud & DevOps**
 
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-
-CI/CD · Jupyter Notebook · Postman · Google Colab
-
-**Core Concepts**
-
-Data Structures & Algorithms · DBMS · OOP · Clean Architecture · Operating Systems · Computer Networks · Cloud Computing
+![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white)
+![CI/CD](https://img.shields.io/badge/-CI%2FCD-2088FF?logo=githubactions&logoColor=white)
+![n8n](https://img.shields.io/badge/-n8n-EA4B71?logo=n8n&logoColor=white)
+![Inngest](https://img.shields.io/badge/-Inngest-1A1A1A?logoColor=white)
+![Resend](https://img.shields.io/badge/-Resend-000000?logo=resend&logoColor=white)
+![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/-Google_Colab-F9AB00?logo=googlecolab&logoColor=white)
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white)
 
 ---
 

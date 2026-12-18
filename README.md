@@ -1,50 +1,41 @@
-# Aditya
+<h1 align="center">Hey, I'm Aditya.</h1>
 
-**Full-stack engineer · Open-source builder · Applied AI**
+<p align="center">
+  <strong>Full-stack &nbsp; / &nbsp; Mobile &nbsp; / &nbsp; Applied ML</strong>
+</p>
 
-I like the messy middle between `what if?` and `it's live.`
+<p align="center">
+  <code>build things. stay curious. repeat.</code>
+</p>
 
-I build software from the database and API all the way to the interface. Lately, I've been working on developer tooling, AI-powered products, and making existing systems a little less painful to maintain.
-
-[Email](mailto:janduaditay@gmail.com) · [GitHub](https://github.com/AdityaJandu)
+<p align="center">
+  <a href="mailto:janduaditay@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/AdityaJandu">GitHub</a>
+</p>
 
 ---
 
-## 01 / Built, not just bookmarked
+### A little about me
 
-### [rpc-dart](https://github.com/AdityaJandu/rpc-dart)
-*TypeScript APIs, meet Flutter.*
+I'm a full-stack, mobile and applied-ML engineer. I work across web, mobile, backend systems and AI, with a soft spot for clean architecture and software that feels simple to use.
 
-An open-source toolkit that generates type-safe Dart clients from tRPC and oRPC backends. Built with request batching, query caching, authentication and real-time subscriptions.
+Most of my time goes into turning ideas into working software, figuring out how things work, and making them work a little better.
 
-`8,000+ downloads in the first three weeks` · [v1.0 release engineering & upgrade tests](https://github.com/AdityaJandu/rpc-dart/pull/11)
+### The toolkit
 
-### [Socratix](https://socratix-nine.vercel.app)
-*An AI learning engine for people who learn by doing.*
-
-Built personalized curriculum graphs, interactive coding exercises and syntax-tree analysis to identify recurring mistakes. Integrated OpenAI Realtime and LiveKit for AI-powered oral examinations.
-
-`Next.js` `TypeScript` `PostgreSQL` `Redis` `OpenAI` `LiveKit`
-
-## 02 / Beyond the side projects
-
-- **Modernized a financial exchange:** migrated a legacy Flask backend from Python 2.7 to 3.12, rebuilt 26 web routes in Next.js and added safeguards against duplicate transactions while preserving existing API compatibility.
-- **Shipped a car rental platform:** built real-time bookings, fleet management and role-based admin dashboards. The platform processed over 1,000 transactions in its first six weeks.
-- **Worked on applied ML:** built an NLP support-ticket classifier that achieved over 95% classification accuracy.
-
-## 03 / My toolbox
-
-| Area | Technologies |
+| | What I work with |
 | :--- | :--- |
-| Languages | TypeScript, JavaScript, Python, Dart, SQL, C++ |
-| Web & mobile | Next.js, React, Tailwind CSS, Flutter, React Native, SwiftUI |
-| Backend & APIs | Node.js, Flask, FastAPI, tRPC, oRPC, WebSockets, webhooks |
-| Data | PostgreSQL, Redis, Supabase, MongoDB, Firebase, Drizzle |
-| AI & automation | OpenAI, LiveKit, NLP, computer vision, n8n |
-| Infrastructure | Docker, AWS, Vercel, CI/CD, GitHub Actions |
-
-Currently enjoying **Zed** for reading and debugging code.
+| **Languages** | `TypeScript` · `JavaScript` · `Python` · `Dart` · `SQL` · `C++` |
+| **Web & mobile** | Next.js · React · Tailwind CSS · Flutter · React Native · SwiftUI |
+| **Backend** | Node.js · Express · FastAPI · tRPC · REST APIs · Webhooks · Event-driven architecture |
+| **Authentication** | JWT · Firebase Auth · BetterAuth |
+| **AI & ML** | OpenAI · Google AI Studio · TensorFlow · NumPy · pandas · NLP · Prompt engineering · Model training & evaluation · OCR & computer vision |
+| **Data** | PostgreSQL · Neon · Supabase · MongoDB · Firebase · MySQL · Drizzle ORM |
+| **Infrastructure** | Git · GitHub · Docker · AWS · CI/CD |
+| **Workflow & tools** | n8n · Inngest · Resend · VS Code · Jupyter · Google Colab · Postman |
 
 ---
 
-If you're building something interesting, especially around developer tooling, AI or full-stack products, [let's talk](mailto:janduaditay@gmail.com).
+<p align="center">
+  <i>Always somewhere between an idea and its next iteration.</i>
+</p>
